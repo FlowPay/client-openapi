@@ -989,6 +989,11 @@
                                         "maxLength": 255,
                                         "description": "Payment description, visible to the payer."
                                     },
+                                    "customizationId": {
+                                        "type": "string",
+                                        "format": "uuid",
+                                        "description": "UUID of the checkout customization to apply to this payment request. The customization must exist and belong to the client application."
+                                    },
                                     "remittanceInformation": {
                                         "type": "string",
                                         "minLength": 5,
